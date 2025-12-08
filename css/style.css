@@ -142,13 +142,44 @@ body {
 .post-full-content {
     font-size: 1.1rem;
 }
+
+/* Страница просмотра поста */
+.post-detail {
+    margin-top: 20px;
+}
+
+.post-header {
+    margin-bottom: 20px;
+}
+
+.post-date {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.post-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin: 30px 0;
+    color: var(--color-text-primary);
+}
+
+.post-content p {
+    margin-bottom: 15px;
+}
+
 .post-actions {
     margin-top: 30px;
     display: flex;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 /* Формы */
+.form-group {
+    margin-bottom: 20px;
+}
+
 .form-group label {
     display: block;
     font-weight: 700;
@@ -185,13 +216,19 @@ body {
     text-decoration: none;
     cursor: pointer;
     transition: all var(--transition-speed);
+    font-size: 1rem;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 .btn-primary {
     background-color: var(--color-accent-green);
     color: #fff;
 }
-.btn-primary:hover {
+.btn-primary:hover:not(:disabled) {
     background-color: #38523f; /* Чуть темнее при наведении */
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
@@ -201,7 +238,7 @@ body {
     background-color: #c94a53;
     color: #fff;
 }
-.btn-danger:hover {
+.btn-danger:hover:not(:disabled) {
     background-color: #a13b42;
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
@@ -211,7 +248,81 @@ body {
     background-color: #e0e0e0;
     color: var(--color-text-primary);
 }
-.btn-secondary:hover {
+.btn-secondary:hover:not(:disabled) {
     background-color: #c7c7c7;
     transform: translateY(-2px);
+}
+
+/* Подтверждение удаления */
+.delete-confirmation {
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.delete-confirmation h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--color-text-primary);
+}
+
+.delete-confirmation p {
+    margin-bottom: 15px;
+    color: var(--color-text-secondary);
+}
+
+.confirmation-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* Сообщение об ошибке */
+.error-message {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: #c94a53;
+}
+
+.error-message h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.error-message p {
+    margin-bottom: 20px;
+    color: var(--color-text-secondary);
+}
+
+/* Сообщение о отсутствии постов */
+.no-posts {
+    text-align: center;
+    padding: 40px;
+    color: var(--color-text-secondary);
+    font-size: 1.1rem;
+}
+
+/* Адаптивные стили */
+@media (max-width: 600px) {
+    .post-title {
+        font-size: 1.5rem;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .post-actions {
+        flex-direction: column;
+    }
+
+    .confirmation-actions {
+        flex-direction: column;
+    }
+
+    .post-card {
+        padding-left: 1.5rem;
+    }
 }

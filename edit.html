@@ -7,35 +7,10 @@
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
+    <div id="header"></div>
 
-    <header class="main-header">
-        <div class="container">
-            <a href="index.html" class="logo">ModernBlog</a>
-            <nav class="main-nav">
-                <a href="add.html" class="active">Добавить пост</a>
-            </nav>
-        </div>
-    </header>
+    <main class="container" id="form-container"></main>
 
-    <main class="container">
-        <h1 class="post-title">Редактировать пост</h1>
-        <form>
-            <div class="form-group">
-                <label for="title">Заголовок</label>
-                <input type="text" id="title" name="title" class="form-control" value="Архитектура современных веб-приложений" required>
-            </div>
-            <div class="form-group">
-                <label for="description">Краткое описание</label>
-                <textarea id="description" name="description" rows="3" class="form-control" required>Обзор популярных архитектурных паттернов...</textarea>
-            </div>
-            <div class="form-group">
-                <label for="content">Полное содержание</label>
-                <textarea id="content" name="content" rows="12" class="form-control" required>Это полное содержание новости...</textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Сохранить изменения</button>
-        </form>
-    </main>
-
-
+    <script type="module" src="./js/pages/edit.js"></script>
 </body>
 </html>
