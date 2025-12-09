@@ -1,0 +1,29 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Shop Mock API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/products": {
+      "get": {
+        "summary": "List products",
+        "responses": {
+          "200": { "description": "OK" }
+        }
+      },
+      "post": {
+        "summary": "Create product",
+        "responses": { "201": { "description": "Created" } }
+      }
+    },
+    "/products/{id}": {
+      "get": { "responses": { "200": { "description": "OK" } } },
+      "patch": { "responses": { "200": { "description": "Updated" } } },
+      "delete": { "responses": { "204": { "description": "Deleted" } } }
+    },
+    "/orders": {
+      "post": { "summary": "Create order", "responses": { "201": { "description": "Created" } } }
+    }
+  }
+}
